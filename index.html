@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Step Heart | 100 Design Showcase</title>
+    <meta
+      name="description"
+      content="Step Heartのホームページをもとに、異なる方向性の100デザインを切り替えて比較できるショーケースです。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-layout="editorial" data-density="airy" data-card-style="soft" data-tone="sunrise">
+    <div class="ambient ambient--one"></div>
+    <div class="ambient ambient--two"></div>
+    <div class="site-shell">
+      <aside class="control-panel">
+        <p class="panel-kicker">100 Patterns</p>
+        <h1>Step Heart Design Lab</h1>
+        <p class="panel-copy">
+          同じ情報設計のまま、配色、書体、余白、背景、カード形状、アクセント表現を切り替えて
+          100パターンを比較できます。
+        </p>
+
+        <div class="control-group">
+          <label for="theme-select">デザインを選択</label>
+          <select id="theme-select" aria-label="デザイン選択"></select>
+        </div>
+
+        <div class="control-actions">
+          <button class="action-button" id="prev-theme" type="button">前へ</button>
+          <button class="action-button action-button--solid" id="random-theme" type="button">ランダム</button>
+          <button class="action-button" id="next-theme" type="button">次へ</button>
+        </div>
+
+        <dl class="theme-meta">
+          <div>
+            <dt>現在</dt>
+            <dd id="theme-id">Pattern 01</dd>
+          </div>
+          <div>
+            <dt>方向性</dt>
+            <dd id="theme-family">Editorial Calm</dd>
+          </div>
+          <div>
+            <dt>特徴</dt>
+            <dd id="theme-tags">余白重視 / 上品 / 柔らかい</dd>
+          </div>
+        </dl>
+
+        <div class="theme-grid" id="theme-grid" aria-label="100デザイン一覧"></div>
+      </aside>
+
+      <main class="page-shell">
+        <section class="hero card hero-card">
+          <div class="hero-copy">
+            <p class="eyebrow">就労移行支援 / 職業訓練</p>
+            <h2>Step Heart</h2>
+            <p class="lead">
+              一人ひとりのペースに合わせて、学び直しから就職準備、実務に近い訓練まで支える支援施設。
+              このページでは、同じ内容を100の異なるデザインで見比べられます。
+            </p>
+          </div>
+
+          <div class="hero-stats">
+            <article>
+              <span>定員</span>
+              <strong>20名</strong>
+            </article>
+            <article>
+              <span>受付時間</span>
+              <strong>平日 9:00 - 17:00</strong>
+            </article>
+            <article>
+              <span>所在地</span>
+              <strong>福岡県久留米市</strong>
+            </article>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button--primary" href="#programs">プログラムを見る</a>
+            <a class="button button--ghost" href="#contact">見学を予約する</a>
+          </div>
+        </section>
+
+        <section class="card intro-strip">
+          <p>100種類すべて、色替えだけでなくタイポグラフィ、角の丸み、背景演出、レイアウト密度まで変化します。</p>
+        </section>
+
+        <section class="card section-card" id="programs">
+          <div class="section-heading">
+            <p class="eyebrow">Programs</p>
+            <h3>就職までを段階的に支える4つの柱</h3>
+          </div>
+
+          <div class="program-grid">
+            <article class="program-card">
+              <h4>基礎学習</h4>
+              <p>生活リズムの安定、PC基礎、文章作成、報連相など、仕事の土台になる習慣を整えます。</p>
+            </article>
+            <article class="program-card">
+              <h4>実践トレーニング</h4>
+              <p>事務作業、軽作業、対人場面の練習を通じて、就職後に必要な力を現場感覚で身につけます。</p>
+            </article>
+            <article class="program-card">
+              <h4>個別サポート</h4>
+              <p>特性や体調に合わせて、相談支援、面談、通所計画の見直しを継続的に行います。</p>
+            </article>
+            <article class="program-card">
+              <h4>就職定着支援</h4>
+              <p>応募書類、面接対策、企業との調整、就職後フォローまで一貫して支援します。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card section-card">
+          <div class="section-heading">
+            <p class="eyebrow">Flow</p>
+            <h3>利用開始までの流れ</h3>
+          </div>
+
+          <div class="flow-grid">
+            <article class="flow-card">
+              <span>01</span>
+              <h4>お問い合わせ</h4>
+              <p>電話、メール、フォームから見学希望日をお知らせください。</p>
+            </article>
+            <article class="flow-card">
+              <span>02</span>
+              <h4>見学・体験</h4>
+              <p>施設の雰囲気、支援内容、通所イメージを実際に確認していただきます。</p>
+            </article>
+            <article class="flow-card">
+              <span>03</span>
+              <h4>利用計画の作成</h4>
+              <p>目標や体調面を整理し、無理のない通所プランを一緒に組み立てます。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact-layout">
+          <section class="card section-card">
+            <div class="section-heading">
+              <p class="eyebrow">Features</p>
+              <h3>Step Heartの特長</h3>
+            </div>
+
+            <ul class="feature-list">
+              <li>少人数で落ち着いた環境</li>
+              <li>個別面談を軸にした柔軟な支援</li>
+              <li>就職準備から定着支援まで一貫対応</li>
+              <li>見学・体験から始められる導入設計</li>
+            </ul>
+          </section>
+
+          <section class="card section-card contact-card" id="contact">
+            <div class="section-heading">
+              <p class="eyebrow">Contact</p>
+              <h3>見学予約・お問い合わせ</h3>
+            </div>
+
+            <div class="contact-columns">
+              <div class="contact-info">
+                <p>〒830-0063 福岡県久留米市荒木町荒木486-39</p>
+                <p>電話 0942-27-1360</p>
+                <p>FAX 0942-27-1309</p>
+                <p>メール s.syokugyougijyutu@outlook.jp</p>
+              </div>
+
+              <form class="contact-form">
+                <label>
+                  お名前
+                  <input type="text" placeholder="山田 花子" />
+                </label>
+                <label>
+                  ご相談内容
+                  <select>
+                    <option>見学予約</option>
+                    <option>体験利用</option>
+                    <option>資料請求</option>
+                  </select>
+                </label>
+                <label>
+                  メッセージ
+                  <textarea rows="4" placeholder="ご希望日時や相談内容をご記入ください"></textarea>
+                </label>
+                <button class="button button--primary" type="button">送信する</button>
+              </form>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
